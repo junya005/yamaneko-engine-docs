@@ -7,10 +7,12 @@ var searchData=
   ['getallgameobjectsbytag_4',['GetAllGameObjectsByTag',['../classyamaneko__engine_1_1Scene.html#a9d999da58376c0fcab1a3489160d3131',1,'yamaneko_engine::Scene']]],
   ['getcurrentscene_5',['GetCurrentScene',['../namespaceyamaneko__engine_1_1SceneManager.html#afd926ee3951563fdaaff1f17158a4814',1,'yamaneko_engine::SceneManager']]],
   ['getloglevelname_6',['GetLogLevelName',['../namespaceyamaneko__engine_1_1Log.html#a777dbcdf81bca7126ba17c8f2f8fd096',1,'yamaneko_engine::Log']]],
-  ['getname_7',['GetName',['../classyamaneko__engine_1_1Scene.html#ab706ad302c8b541d5e6eb65ac1c37c86',1,'yamaneko_engine::Scene']]],
-  ['glbuffer_8',['GLBuffer',['../classyamaneko__engine_1_1GLBuffer.html',1,'yamaneko_engine']]],
-  ['glcommandlist_9',['GLCommandList',['../classyamaneko__engine_1_1GLCommandList.html',1,'yamaneko_engine']]],
-  ['gldevice_10',['GLDevice',['../classyamaneko__engine_1_1GLDevice.html',1,'yamaneko_engine']]],
-  ['glshader_11',['GLShader',['../classyamaneko__engine_1_1GLShader.html',1,'yamaneko_engine']]],
-  ['gltexture_12',['GLTexture',['../classyamaneko__engine_1_1GLTexture.html',1,'yamaneko_engine']]]
+  ['getmodule_7',['GetModule',['../classyamaneko__engine_1_1GameObject.html#a5d49c0151e63d6ab0272d9bd6a08df11',1,'yamaneko_engine::GameObject']]],
+  ['getname_8',['GetName',['../classyamaneko__engine_1_1Scene.html#ab706ad302c8b541d5e6eb65ac1c37c86',1,'yamaneko_engine::Scene']]],
+  ['getsubmodule_9',['GetSubModule',['../classyamaneko__engine_1_1Module.html#aac2b5155dea3f8035fb109b8efb3dd3c',1,'yamaneko_engine::Module']]],
+  ['glbuffer_10',['GLBuffer',['../classyamaneko__engine_1_1GLBuffer.html',1,'yamaneko_engine']]],
+  ['glcommandlist_11',['GLCommandList',['../classyamaneko__engine_1_1GLCommandList.html',1,'yamaneko_engine']]],
+  ['gldevice_12',['GLDevice',['../classyamaneko__engine_1_1GLDevice.html',1,'yamaneko_engine']]],
+  ['glshader_13',['GLShader',['../classyamaneko__engine_1_1GLShader.html',1,'yamaneko_engine']]],
+  ['gltexture_14',['GLTexture',['../classyamaneko__engine_1_1GLTexture.html',1,'yamaneko_engine']]]
 ];

@@ -115,6 +115,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>SetOwner</b> (<a clas
 <tr class="memitem:a6f4ac8fb12ebb840ff2a3742649cebb7" id="r_a6f4ac8fb12ebb840ff2a3742649cebb7"><td class="memTemplParams" colspan="2"><a id="a6f4ac8fb12ebb840ff2a3742649cebb7" name="a6f4ac8fb12ebb840ff2a3742649cebb7"></a>
 template&lt;typename T, typename... Args&gt; </td></tr>
 <tr class="memitem:a6f4ac8fb12ebb840ff2a3742649cebb7 template"><td class="memItemLeft" align="right" valign="top">T *&#160;</td><td class="memItemRight" valign="bottom"><b>AddSubModule</b> (Args &amp;&amp;... args)</td></tr>
+<tr class="memitem:aac2b5155dea3f8035fb109b8efb3dd3c" id="r_aac2b5155dea3f8035fb109b8efb3dd3c"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:aac2b5155dea3f8035fb109b8efb3dd3c template"><td class="memItemLeft" align="right" valign="top">T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac2b5155dea3f8035fb109b8efb3dd3c">GetSubModule</a> ()</td></tr>
+<tr class="memdesc:aac2b5155dea3f8035fb109b8efb3dd3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">サブモジュール一覧から、指定した型のサブモジュールを取得します。  <br /></td></tr>
 <tr class="memitem:abc80e425d80d9cd9b0b93c62d968ef61" id="r_abc80e425d80d9cd9b0b93c62d968ef61"><td class="memItemLeft" align="right" valign="top"><a id="abc80e425d80d9cd9b0b93c62d968ef61" name="abc80e425d80d9cd9b0b93c62d968ef61"></a>
 <a class="el" href="classyamaneko__engine_1_1GameObject.html">GameObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetGameObject</b> () const</td></tr>
 <tr class="memitem:ae5e2d127db286be3a7093fd964c0b93e" id="r_ae5e2d127db286be3a7093fd964c0b93e"><td class="memItemLeft" align="right" valign="top"><a id="ae5e2d127db286be3a7093fd964c0b93e" name="ae5e2d127db286be3a7093fd964c0b93e"></a>
@@ -131,6 +134,43 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>OnUpdate</b> 
 <tr class="memitem:a0e52571125fc5330bf5a85acb5efbdf8" id="r_a0e52571125fc5330bf5a85acb5efbdf8"><td class="memItemLeft" align="right" valign="top"><a id="a0e52571125fc5330bf5a85acb5efbdf8" name="a0e52571125fc5330bf5a85acb5efbdf8"></a>
 virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>OnRender</b> ()</td></tr>
 </table>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">関数詳解</h2>
+<a id="aac2b5155dea3f8035fb109b8efb3dd3c" name="aac2b5155dea3f8035fb109b8efb3dd3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac2b5155dea3f8035fb109b8efb3dd3c">&#9670;&#160;</a></span>GetSubModule()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T * yamaneko_engine::Module::GetSubModule </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>サブモジュール一覧から、指定した型のサブモジュールを取得します。 </p>
+<dl class="tparams"><dt>テンプレート引数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>取得したいサブモジュールの型です。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>指定した型に一致する最初のサブモジュールへのポインタを返します。見つからない場合は nullptr を返します。</dd></dl>
+
+</div>
+</div>
 <hr/>このクラス詳解は次のファイルから抽出されました:<ul>
 <li>engine/scene/module/<a class="el" href="Module_8h_source.html">Module.h</a></li>
 <li>engine/scene/module/<b>Module.cpp</b></li>
