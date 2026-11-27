@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['vertex_0',['Vertex',['../structyamaneko__engine_1_1Vertex.html',1,'yamaneko_engine']]],
-  ['viewinfo_1',['ViewInfo',['../classyamaneko__engine_1_1ViewInfo.html',1,'yamaneko_engine']]]
+  ['uirenderer_0',['UIRenderer',['../classyamaneko__engine_1_1UIRenderer.html',1,'yamaneko_engine']]]
 ];

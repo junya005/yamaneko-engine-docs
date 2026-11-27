@@ -1,16 +1,6 @@
 var searchData=
 [
-  ['readallbytes_0',['ReadAllBytes',['../namespaceyamaneko__engine_1_1FileSystem.html#a27b35fd91bc60c991bf41918f0d8cc8a',1,'yamaneko_engine::FileSystem']]],
-  ['readalltext_1',['ReadAllText',['../namespaceyamaneko__engine_1_1FileSystem.html#a23933ae16d6a82c67096ed59d626f308',1,'yamaneko_engine::FileSystem']]],
-  ['removegameobject_2',['RemoveGameObject',['../classyamaneko__engine_1_1Scene.html#a594bc1ba18cf3ae7a55dac047af58ccc',1,'yamaneko_engine::Scene']]],
-  ['removegameobjectbytag_3',['RemoveGameObjectByTag',['../classyamaneko__engine_1_1Scene.html#a96fd26b5ab38eaabc0a33348aa502a44',1,'yamaneko_engine::Scene']]],
-  ['removegameobjects_4',['RemoveGameObjects',['../classyamaneko__engine_1_1Scene.html#a72ba4558a043215a6b5d21201ace4300',1,'yamaneko_engine::Scene']]],
-  ['render_5',['Render',['../classyamaneko__engine_1_1Scene.html#acf304d383f9e7bc2fa198439f5d80e4d',1,'yamaneko_engine::Scene::Render()'],['../namespaceyamaneko__engine_1_1SceneManager.html#a807ac2cc4c0b41bdf6b46cc372cbafaf',1,'yamaneko_engine::SceneManager::Render()']]],
-  ['requestscenechange_6',['RequestSceneChange',['../namespaceyamaneko__engine_1_1SceneManager.html#ac3eaf445b2586404b9d0c2be0946dfdb',1,'yamaneko_engine::SceneManager::RequestSceneChange(std::unique_ptr&lt; Scene &gt; new_scene)'],['../namespaceyamaneko__engine_1_1SceneManager.html#a96e5f1abade31a0a04a7245dc1b1d7b0',1,'yamaneko_engine::SceneManager::RequestSceneChange(std::string scene_name)']]],
-  ['rhibuffer_7',['RHIBuffer',['../classyamaneko__engine_1_1RHIBuffer.html',1,'yamaneko_engine']]],
-  ['rhicommandlist_8',['RHICommandList',['../classyamaneko__engine_1_1RHICommandList.html',1,'yamaneko_engine']]],
-  ['rhidevice_9',['RHIDevice',['../classyamaneko__engine_1_1RHIDevice.html',1,'yamaneko_engine']]],
-  ['rhidevicedesc_10',['RHIDeviceDesc',['../structyamaneko__engine_1_1RHIDeviceDesc.html',1,'yamaneko_engine']]],
-  ['rhishader_11',['RHIShader',['../classyamaneko__engine_1_1RHIShader.html',1,'yamaneko_engine']]],
-  ['rhitexture_12',['RHITexture',['../classyamaneko__engine_1_1RHITexture.html',1,'yamaneko_engine']]]
+  ['oninitialize_0',['OnInitialize',['../classyamaneko__engine_1_1ai_1_1BTBehavior.html#aa7a3e968140cfa29fd19d6bb3671f34b',1,'yamaneko_engine::ai::BTBehavior::OnInitialize()'],['../classyamaneko__engine_1_1ai_1_1BTSequence.html#ab98e216a1c11f23d3c0c916efb113849',1,'yamaneko_engine::ai::BTSequence::OnInitialize()'],['../classyamaneko__engine_1_1ai_1_1BTSelector.html#a4f4416415a3c8a47ce4fa27738d2322a',1,'yamaneko_engine::ai::BTSelector::OnInitialize()'],['../classyamaneko__engine_1_1ai_1_1BTParallel.html#a91a65ad5b8e9083f0483033035752f3c',1,'yamaneko_engine::ai::BTParallel::OnInitialize()']]],
+  ['onterminate_1',['OnTerminate',['../classyamaneko__engine_1_1ai_1_1BTBehavior.html#a2bc201739686ffdf933b1a900c329670',1,'yamaneko_engine::ai::BTBehavior::OnTerminate()'],['../classyamaneko__engine_1_1ai_1_1BTParallel.html#abe934817480d37cf3a2dcc97c3701ed3',1,'yamaneko_engine::ai::BTParallel::OnTerminate()']]],
+  ['onuirender_2',['OnUIRender',['../namespaceyamaneko__engine_1_1SceneManager.html#a3d9133b4ebc90bb6084446298434b28c',1,'yamaneko_engine::SceneManager']]]
 ];

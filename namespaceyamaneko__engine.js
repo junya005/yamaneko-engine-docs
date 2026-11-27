@@ -1,5 +1,6 @@
 var namespaceyamaneko__engine =
 [
+    [ "ai", "namespaceyamaneko__engine_1_1ai.html", "namespaceyamaneko__engine_1_1ai" ],
     [ "Config", "namespaceyamaneko__engine_1_1Config.html", "namespaceyamaneko__engine_1_1Config" ],
     [ "Log", "namespaceyamaneko__engine_1_1Log.html", "namespaceyamaneko__engine_1_1Log" ],
     [ "FileSystem", "namespaceyamaneko__engine_1_1FileSystem.html", [

@@ -1,0 +1,243 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>My Project: yamaneko_engine::ai::BTBehavior クラス</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">My Project
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','検索',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classyamaneko__engine_1_1ai_1_1BTBehavior.html','','classyamaneko__engine_1_1ai_1_1BTBehavior-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">yamaneko_engine::ai::BTBehavior クラス<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+<div class="dynheader">
+yamaneko_engine::ai::BTBehavior の継承関係図</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="classyamaneko__engine_1_1ai_1_1BTBehavior.png" usemap="#yamaneko_5Fengine_3A_3Aai_3A_3ABTBehavior_map" alt=""/>
+  <map id="yamaneko_5Fengine_3A_3Aai_3A_3ABTBehavior_map" name="yamaneko_5Fengine_3A_3Aai_3A_3ABTBehavior_map">
+<area href="classyamaneko__engine_1_1ai_1_1BTComposite.html" alt="yamaneko_engine::ai::BTComposite" shape="rect" coords="219,56,428,80"/>
+<area href="classyamaneko__engine_1_1ai_1_1BTDecorator.html" alt="yamaneko_engine::ai::BTDecorator" shape="rect" coords="438,56,647,80"/>
+<area href="classyamaneko__engine_1_1ai_1_1BTParallel.html" alt="yamaneko_engine::ai::BTParallel" shape="rect" coords="0,112,209,136"/>
+<area href="classyamaneko__engine_1_1ai_1_1BTSelector.html" alt="yamaneko_engine::ai::BTSelector" shape="rect" coords="219,112,428,136"/>
+<area href="classyamaneko__engine_1_1ai_1_1BTSequence.html" alt="yamaneko_engine::ai::BTSequence" shape="rect" coords="438,112,647,136"/>
+<area href="structyamaneko__engine_1_1ai_1_1BTMonitor.html" alt="yamaneko_engine::ai::BTMonitor" shape="rect" coords="0,168,209,192"/>
+<area href="classyamaneko__engine_1_1ai_1_1BTFilter.html" alt="yamaneko_engine::ai::BTFilter" shape="rect" coords="438,168,647,192"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:acc9fc81f2fb106554cc657f5f1cb53fd" id="r_acc9fc81f2fb106554cc657f5f1cb53fd"><td class="memItemLeft" align="right" valign="top"><a id="acc9fc81f2fb106554cc657f5f1cb53fd" name="acc9fc81f2fb106554cc657f5f1cb53fd"></a>
+<a class="el" href="namespaceyamaneko__engine_1_1ai.html#ac94be30cc893fbd3c78913245ad41d00">BTStatus</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Tick</b> (<a class="el" href="structyamaneko__engine_1_1ai_1_1BTContext.html">BTContext</a> &amp;context)</td></tr>
+<tr class="memitem:a36a1e0e2f90e9cc881b19b924b677665" id="r_a36a1e0e2f90e9cc881b19b924b677665"><td class="memItemLeft" align="right" valign="top"><a id="a36a1e0e2f90e9cc881b19b924b677665" name="a36a1e0e2f90e9cc881b19b924b677665"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Abort</b> ()</td></tr>
+<tr class="memitem:a1c76a366c84f29460a2afa9eb2ad7967" id="r_a1c76a366c84f29460a2afa9eb2ad7967"><td class="memItemLeft" align="right" valign="top"><a id="a1c76a366c84f29460a2afa9eb2ad7967" name="a1c76a366c84f29460a2afa9eb2ad7967"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Reset</b> ()</td></tr>
+<tr class="memitem:ae0bc2109bd3f4fa96429f474a96c7776" id="r_ae0bc2109bd3f4fa96429f474a96c7776"><td class="memItemLeft" align="right" valign="top"><a id="ae0bc2109bd3f4fa96429f474a96c7776" name="ae0bc2109bd3f4fa96429f474a96c7776"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsTerminated</b> () const</td></tr>
+<tr class="memitem:a5d1031c989367a951d02054b378d9224" id="r_a5d1031c989367a951d02054b378d9224"><td class="memItemLeft" align="right" valign="top"><a id="a5d1031c989367a951d02054b378d9224" name="a5d1031c989367a951d02054b378d9224"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsRunning</b> () const</td></tr>
+<tr class="memitem:afe0270d4899be48e71c427c1eccf15a0" id="r_afe0270d4899be48e71c427c1eccf15a0"><td class="memItemLeft" align="right" valign="top"><a id="afe0270d4899be48e71c427c1eccf15a0" name="afe0270d4899be48e71c427c1eccf15a0"></a>
+<a class="el" href="namespaceyamaneko__engine_1_1ai.html#ac94be30cc893fbd3c78913245ad41d00">BTStatus</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetStatus</b> () const</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+限定公開メンバ関数</h2></td></tr>
+<tr class="memitem:aa7a3e968140cfa29fd19d6bb3671f34b" id="r_aa7a3e968140cfa29fd19d6bb3671f34b"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa7a3e968140cfa29fd19d6bb3671f34b">OnInitialize</a> ()</td></tr>
+<tr class="memdesc:aa7a3e968140cfa29fd19d6bb3671f34b"><td class="mdescLeft">&#160;</td><td class="mdescRight">最初の呼び出しの直前に一度だけ呼び出される初期化処理です。  <br /></td></tr>
+<tr class="memitem:a6aabe7ff413cb1f559f2522d95ee3900" id="r_a6aabe7ff413cb1f559f2522d95ee3900"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="namespaceyamaneko__engine_1_1ai.html#ac94be30cc893fbd3c78913245ad41d00">BTStatus</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6aabe7ff413cb1f559f2522d95ee3900">Update</a> (<a class="el" href="structyamaneko__engine_1_1ai_1_1BTContext.html">BTContext</a> &amp;context)=0</td></tr>
+<tr class="memdesc:a6aabe7ff413cb1f559f2522d95ee3900"><td class="mdescLeft">&#160;</td><td class="mdescRight">動作ツリーが実行されるたびに呼び出される更新処理です。実行ステータスによって終了されたことが通知するまで続きます。  <br /></td></tr>
+<tr class="memitem:a2bc201739686ffdf933b1a900c329670" id="r_a2bc201739686ffdf933b1a900c329670"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2bc201739686ffdf933b1a900c329670">OnTerminate</a> (<a class="el" href="namespaceyamaneko__engine_1_1ai.html#ac94be30cc893fbd3c78913245ad41d00">BTStatus</a> status)</td></tr>
+<tr class="memdesc:a2bc201739686ffdf933b1a900c329670"><td class="mdescLeft">&#160;</td><td class="mdescRight">前回の更新処理が終了したことが通知されると一度だけ呼び出される終了処理です。  <br /></td></tr>
+</table>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">関数詳解</h2>
+<a id="aa7a3e968140cfa29fd19d6bb3671f34b" name="aa7a3e968140cfa29fd19d6bb3671f34b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7a3e968140cfa29fd19d6bb3671f34b">&#9670;&#160;</a></span>OnInitialize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void yamaneko_engine::ai::BTBehavior::OnInitialize </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>最初の呼び出しの直前に一度だけ呼び出される初期化処理です。 </p>
+
+<p><a class="el" href="classyamaneko__engine_1_1ai_1_1BTParallel.html#a91a65ad5b8e9083f0483033035752f3c">yamaneko_engine::ai::BTParallel</a>, <a class="el" href="classyamaneko__engine_1_1ai_1_1BTSelector.html#a4f4416415a3c8a47ce4fa27738d2322a">yamaneko_engine::ai::BTSelector</a>, <a class="el" href="classyamaneko__engine_1_1ai_1_1BTSequence.html#ab98e216a1c11f23d3c0c916efb113849">yamaneko_engine::ai::BTSequence</a>で再実装されています。</p>
+
+</div>
+</div>
+<a id="a2bc201739686ffdf933b1a900c329670" name="a2bc201739686ffdf933b1a900c329670"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2bc201739686ffdf933b1a900c329670">&#9670;&#160;</a></span>OnTerminate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void yamaneko_engine::ai::BTBehavior::OnTerminate </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespaceyamaneko__engine_1_1ai.html#ac94be30cc893fbd3c78913245ad41d00">BTStatus</a></td>          <td class="paramname"><span class="paramname"><em>status</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>前回の更新処理が終了したことが通知されると一度だけ呼び出される終了処理です。 </p>
+
+<p><a class="el" href="classyamaneko__engine_1_1ai_1_1BTParallel.html#abe934817480d37cf3a2dcc97c3701ed3">yamaneko_engine::ai::BTParallel</a>で再実装されています。</p>
+
+</div>
+</div>
+<a id="a6aabe7ff413cb1f559f2522d95ee3900" name="a6aabe7ff413cb1f559f2522d95ee3900"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6aabe7ff413cb1f559f2522d95ee3900">&#9670;&#160;</a></span>Update()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="namespaceyamaneko__engine_1_1ai.html#ac94be30cc893fbd3c78913245ad41d00">BTStatus</a> yamaneko_engine::ai::BTBehavior::Update </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structyamaneko__engine_1_1ai_1_1BTContext.html">BTContext</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>context</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>動作ツリーが実行されるたびに呼び出される更新処理です。実行ステータスによって終了されたことが通知するまで続きます。 </p>
+
+<p><a class="el" href="classyamaneko__engine_1_1ai_1_1BTParallel.html#a8a2cf6a2d8c661c877130682432dc47f">yamaneko_engine::ai::BTParallel</a>, <a class="el" href="classyamaneko__engine_1_1ai_1_1BTSelector.html#a0c894972c6971cebcb61446a1e97184c">yamaneko_engine::ai::BTSelector</a>, <a class="el" href="classyamaneko__engine_1_1ai_1_1BTSequence.html#a84e8b29a995055db42d7a2434723eea6">yamaneko_engine::ai::BTSequence</a>で実装されています。</p>
+
+</div>
+</div>
+<hr/>このクラス詳解は次のファイルから抽出されました:<ul>
+<li>engine/ai/bt/<a class="el" href="BehaviorTree_8h_source.html">BehaviorTree.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespaceyamaneko__engine.html">yamaneko_engine</a></li><li class="navelem"><a href="namespaceyamaneko__engine_1_1ai.html">ai</a></li><li class="navelem"><a href="classyamaneko__engine_1_1ai_1_1BTBehavior.html">BTBehavior</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>
