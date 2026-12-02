@@ -92,110 +92,110 @@ $(function(){initNavTree('Log_8h_source.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;cstddef&gt;</span></div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;deque&gt;</span></div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &lt;format&gt;</span></div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &lt;iostream&gt;</span></div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &lt;mutex&gt;</span></div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &lt;string&gt;</span></div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="preprocessor">#include &lt;string_view&gt;</span></div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="preprocessor">#include &lt;utility&gt;</span></div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="comment">// ログ出力を簡易的に行えるマクロの定義</span></div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="preprocessor">#define LOG_TRACE(category, message) yamaneko_engine::Log::Write( \</span></div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="preprocessor">            yamaneko_engine::Log::LogLevel::Trace, \</span></div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="preprocessor">            category, \</span></div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">            message + std::string(&quot; [&quot;) + __FILE__ + &quot;:&quot; + std::to_string(__LINE__) + &quot;]&quot;)</span></div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="preprocessor">#define LOG_DEBUG(category, message) yamaneko_engine::Log::Write( \</span></div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">            yamaneko_engine::Log::LogLevel::Debug, \</span></div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="preprocessor">            category, \</span></div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="preprocessor">            message + std::string(&quot; [&quot;) + __FILE__ + &quot;:&quot; + std::to_string(__LINE__) + &quot;]&quot;)</span></div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">#define LOG_INFO(category, message) yamaneko_engine::Log::Write( \</span></div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">            yamaneko_engine::Log::LogLevel::Info, \</span></div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">            category, \</span></div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="preprocessor">            message + std::string(&quot; [&quot;) + __FILE__ + &quot;:&quot; + std::to_string(__LINE__) + &quot;]&quot;)</span></div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="preprocessor">#define LOG_WARNING(category, message) yamaneko_engine::Log::Write( \</span></div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="preprocessor">            yamaneko_engine::Log::LogLevel::Warning, \</span></div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="preprocessor">            category, \</span></div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="preprocessor">            message + std::string(&quot; [&quot;) + __FILE__ + &quot;:&quot; + std::to_string(__LINE__) + &quot;]&quot;)</span></div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="preprocessor">#define LOG_ERROR(category, message) yamaneko_engine::Log::Write( \</span></div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="preprocessor">            yamaneko_engine::Log::LogLevel::Error, \</span></div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="preprocessor">            category, \</span></div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="preprocessor">            message + std::string(&quot; [&quot;) + __FILE__ + &quot;:&quot; + std::to_string(__LINE__) + &quot;]&quot;)</span></div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceyamaneko__engine_1_1Log.html">yamaneko_engine::Log</a> {</div>
-<div class="foldopen" id="foldopen00054" data-start="{" data-end="};">
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">   54</a></span>    <span class="keyword">enum class</span> <a class="code hl_enumeration" href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">LogLevel</a> {</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        Trace,</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        Debug,</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>        Info,</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        Warning,</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>        Error,</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        Critical</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    };</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;cstddef&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;deque&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;format&gt;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &lt;iostream&gt;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &lt;mutex&gt;</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &lt;string_view&gt;</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="preprocessor">#include &lt;utility&gt;</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment">// ログ出力を簡易的に行えるマクロの定義</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="preprocessor">#define LOG_TRACE(category, message) yamaneko_engine::Log::Write( \</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="preprocessor">            yamaneko_engine::Log::LogLevel::Trace, \</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="preprocessor">            category, \</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="preprocessor">            message + std::string(&quot; [&quot;) + __FILE__ + &quot;:&quot; + std::to_string(__LINE__) + &quot;]&quot;)</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#define LOG_DEBUG(category, message) yamaneko_engine::Log::Write( \</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="preprocessor">            yamaneko_engine::Log::LogLevel::Debug, \</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">            category, \</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="preprocessor">            message + std::string(&quot; [&quot;) + __FILE__ + &quot;:&quot; + std::to_string(__LINE__) + &quot;]&quot;)</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="preprocessor">#define LOG_INFO(category, message) yamaneko_engine::Log::Write( \</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">            yamaneko_engine::Log::LogLevel::Info, \</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">            category, \</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">            message + std::string(&quot; [&quot;) + __FILE__ + &quot;:&quot; + std::to_string(__LINE__) + &quot;]&quot;)</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#define LOG_WARNING(category, message) yamaneko_engine::Log::Write( \</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="preprocessor">            yamaneko_engine::Log::LogLevel::Warning, \</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="preprocessor">            category, \</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="preprocessor">            message + std::string(&quot; [&quot;) + __FILE__ + &quot;:&quot; + std::to_string(__LINE__) + &quot;]&quot;)</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="preprocessor">#define LOG_ERROR(category, message) yamaneko_engine::Log::Write( \</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="preprocessor">            yamaneko_engine::Log::LogLevel::Error, \</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="preprocessor">            category, \</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="preprocessor">            message + std::string(&quot; [&quot;) + __FILE__ + &quot;:&quot; + std::to_string(__LINE__) + &quot;]&quot;)</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceyamaneko__engine_1_1Log.html">yamaneko_engine::Log</a> {</div>
+<div class="foldopen" id="foldopen00053" data-start="{" data-end="};">
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">   53</a></span>    <span class="keyword">enum class</span> <a class="code hl_enumeration" href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">LogLevel</a> {</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        Trace,</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        Debug,</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        Info,</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>        Warning,</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        Error,</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>        Critical</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    };</div>
 </div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span></div>
-<div class="foldopen" id="foldopen00068" data-start="{" data-end="}">
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="namespaceyamaneko__engine_1_1Log.html#a777dbcdf81bca7126ba17c8f2f8fd096">   68</a></span>    <span class="keyword">inline</span> <span class="keyword">const</span> <span class="keywordtype">char</span>* <a class="code hl_function" href="namespaceyamaneko__engine_1_1Log.html#a777dbcdf81bca7126ba17c8f2f8fd096">GetLogLevelName</a>(<a class="code hl_enumeration" href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">LogLevel</a> level) <span class="keyword">noexcept</span> {</div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>        <span class="keywordflow">switch</span> (level) {</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        <span class="keywordflow">case</span> LogLevel::Trace:    <span class="keywordflow">return</span> <span class="stringliteral">&quot;TRACE&quot;</span>;</div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>        <span class="keywordflow">case</span> LogLevel::Debug:    <span class="keywordflow">return</span> <span class="stringliteral">&quot;DEBUG&quot;</span>;</div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        <span class="keywordflow">case</span> LogLevel::Info:     <span class="keywordflow">return</span> <span class="stringliteral">&quot;INFO&quot;</span>;</div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>        <span class="keywordflow">case</span> LogLevel::Warning:  <span class="keywordflow">return</span> <span class="stringliteral">&quot;WARN&quot;</span>;</div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>        <span class="keywordflow">case</span> LogLevel::Error:    <span class="keywordflow">return</span> <span class="stringliteral">&quot;ERROR&quot;</span>;</div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>        <span class="keywordflow">case</span> LogLevel::Critical: <span class="keywordflow">return</span> <span class="stringliteral">&quot;CRITICAL&quot;</span>;</div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>        }</div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>        <span class="keywordflow">return</span> <span class="stringliteral">&quot;UNKNOWN&quot;</span>;</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    }</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span></div>
+<div class="foldopen" id="foldopen00067" data-start="{" data-end="}">
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="namespaceyamaneko__engine_1_1Log.html#a777dbcdf81bca7126ba17c8f2f8fd096">   67</a></span>    <span class="keyword">inline</span> <span class="keyword">const</span> <span class="keywordtype">char</span>* <a class="code hl_function" href="namespaceyamaneko__engine_1_1Log.html#a777dbcdf81bca7126ba17c8f2f8fd096">GetLogLevelName</a>(<a class="code hl_enumeration" href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">LogLevel</a> level) <span class="keyword">noexcept</span> {</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        <span class="keywordflow">switch</span> (level) {</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>        <span class="keywordflow">case</span> LogLevel::Trace:    <span class="keywordflow">return</span> <span class="stringliteral">&quot;TRACE&quot;</span>;</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        <span class="keywordflow">case</span> LogLevel::Debug:    <span class="keywordflow">return</span> <span class="stringliteral">&quot;DEBUG&quot;</span>;</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>        <span class="keywordflow">case</span> LogLevel::Info:     <span class="keywordflow">return</span> <span class="stringliteral">&quot;INFO&quot;</span>;</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        <span class="keywordflow">case</span> LogLevel::Warning:  <span class="keywordflow">return</span> <span class="stringliteral">&quot;WARN&quot;</span>;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>        <span class="keywordflow">case</span> LogLevel::Error:    <span class="keywordflow">return</span> <span class="stringliteral">&quot;ERROR&quot;</span>;</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>        <span class="keywordflow">case</span> LogLevel::Critical: <span class="keywordflow">return</span> <span class="stringliteral">&quot;CRITICAL&quot;</span>;</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>        }</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>        <span class="keywordflow">return</span> <span class="stringliteral">&quot;UNKNOWN&quot;</span>;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    }</div>
 </div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span></div>
-<div class="foldopen" id="foldopen00083" data-start="{" data-end="};">
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno"><a class="line" href="structyamaneko__engine_1_1Log_1_1LogEntry.html">   83</a></span>    <span class="keyword">struct </span><a class="code hl_struct" href="structyamaneko__engine_1_1Log_1_1LogEntry.html">LogEntry</a> {</div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>        <a class="code hl_enumeration" href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">LogLevel</a> level;</div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>        std::string category;</div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>        std::string message;</div>
-<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    };</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span></div>
+<div class="foldopen" id="foldopen00082" data-start="{" data-end="};">
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="structyamaneko__engine_1_1Log_1_1LogEntry.html">   82</a></span>    <span class="keyword">struct </span><a class="code hl_struct" href="structyamaneko__engine_1_1Log_1_1LogEntry.html">LogEntry</a> {</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        <a class="code hl_enumeration" href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">LogLevel</a> level;</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>        std::string category;</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>        std::string message;</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>    };</div>
 </div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span> </div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    <span class="keyword">namespace</span>{</div>
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>        [[nondiscard]]</div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>        <span class="keywordtype">bool</span> ShouldLog(<a class="code hl_enumeration" href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">LogLevel</a> level);</div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span> </div>
-<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>        [[nondiscard]]</div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>        <span class="keywordtype">bool</span> IsHistoryEnabled();</div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span> </div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>        <span class="keywordtype">void</span> OutputLog(std::string_view log_level_name, std::string_view category, std::string_view message);</div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span> </div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>        <span class="keywordtype">void</span> AppendHistoryUnlocked(<a class="code hl_struct" href="structyamaneko__engine_1_1Log_1_1LogEntry.html">LogEntry</a>&amp;&amp; entry);</div>
-<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    }</div>
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    </div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceyamaneko__engine_1_1Log.html#a37e7c7f85bb6fb880de84731cb2b3ffe">SetMinimumLevel</a>(<a class="code hl_enumeration" href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">LogLevel</a> level);   </div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceyamaneko__engine_1_1Log.html#a773345fc15bbb6221545d00989932738">Initialize</a>(std::size_t capacity = 2000);</div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceyamaneko__engine_1_1Log.html#ae40529107e3df0aed4ed121f0a005f17">Write</a>(<a class="code hl_enumeration" href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">LogLevel</a> level, std::string_view category, std::string_view message);</div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    <span class="keyword">template</span>&lt;<span class="keyword">class</span>... Args&gt;</div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceyamaneko__engine_1_1Log.html#a9398fb377073f755759ced6e1e0b91b9">Writef</a>(<a class="code hl_enumeration" href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">LogLevel</a> level, std::string_view category, std::format_string&lt;Args...&gt; format, Args&amp;&amp;... args);</div>
-<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>    [[nodiscard]]</div>
-<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>    std::vector&lt;LogEntry&gt; <a class="code hl_function" href="namespaceyamaneko__engine_1_1Log.html#a0e7570644bf18986ee9917d49a3f1e7e">Snapshot</a>();</div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceyamaneko__engine_1_1Log.html#a3c1ffc987c52ece7a883cc2cc64fc72c">Clear</a>();</div>
-<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>}</div>
-<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html">yamaneko_engine::Log</a></div><div class="ttdoc">ログに関する関数の実装。</div><div class="ttdef"><b>Definition</b> Log.cpp:14</div></div>
-<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html_a0e7570644bf18986ee9917d49a3f1e7e"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html#a0e7570644bf18986ee9917d49a3f1e7e">yamaneko_engine::Log::Snapshot</a></div><div class="ttdeci">std::vector&lt; LogEntry &gt; Snapshot()</div><div class="ttdoc">ログ履歴をコピーして返します。</div><div class="ttdef"><b>Definition</b> Log.cpp:128</div></div>
-<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html_a37e7c7f85bb6fb880de84731cb2b3ffe"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html#a37e7c7f85bb6fb880de84731cb2b3ffe">yamaneko_engine::Log::SetMinimumLevel</a></div><div class="ttdeci">void SetMinimumLevel(LogLevel level)</div><div class="ttdoc">ログの最低レベルを設定します</div><div class="ttdef"><b>Definition</b> Log.cpp:55</div></div>
-<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html_a3c1ffc987c52ece7a883cc2cc64fc72c"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html#a3c1ffc987c52ece7a883cc2cc64fc72c">yamaneko_engine::Log::Clear</a></div><div class="ttdeci">void Clear()</div><div class="ttdoc">ログ履歴を削除します</div><div class="ttdef"><b>Definition</b> Log.cpp:138</div></div>
-<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html_a773345fc15bbb6221545d00989932738"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html#a773345fc15bbb6221545d00989932738">yamaneko_engine::Log::Initialize</a></div><div class="ttdeci">void Initialize(std::size_t capacity)</div><div class="ttdoc">ログシステムを初期化します</div><div class="ttdef"><b>Definition</b> Log.cpp:64</div></div>
-<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html_a777dbcdf81bca7126ba17c8f2f8fd096"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html#a777dbcdf81bca7126ba17c8f2f8fd096">yamaneko_engine::Log::GetLogLevelName</a></div><div class="ttdeci">const char * GetLogLevelName(LogLevel level) noexcept</div><div class="ttdoc">ログのレベル名を取得します</div><div class="ttdef"><b>Definition</b> Log.h:68</div></div>
-<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html_a9398fb377073f755759ced6e1e0b91b9"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html#a9398fb377073f755759ced6e1e0b91b9">yamaneko_engine::Log::Writef</a></div><div class="ttdeci">void Writef(LogLevel level, std::string_view category, std::format_string&lt; Args... &gt; format, Args &amp;&amp;... args)</div><div class="ttdoc">数値の中身をログとして出力します</div><div class="ttdef"><b>Definition</b> Log.cpp:110</div></div>
-<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html_abd235ea091bf6423a94baa3bac49f982"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">yamaneko_engine::Log::LogLevel</a></div><div class="ttdeci">LogLevel</div><div class="ttdoc">ログのレベル</div><div class="ttdef"><b>Definition</b> Log.h:54</div></div>
-<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html_ae40529107e3df0aed4ed121f0a005f17"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html#ae40529107e3df0aed4ed121f0a005f17">yamaneko_engine::Log::Write</a></div><div class="ttdeci">void Write(LogLevel level, std::string_view category, std::string_view message)</div><div class="ttdoc">ログを書きます</div><div class="ttdef"><b>Definition</b> Log.cpp:75</div></div>
-<div class="ttc" id="astructyamaneko__engine_1_1Log_1_1LogEntry_html"><div class="ttname"><a href="structyamaneko__engine_1_1Log_1_1LogEntry.html">yamaneko_engine::Log::LogEntry</a></div><div class="ttdoc">ログの出力に必要なデータの構造体</div><div class="ttdef"><b>Definition</b> Log.h:83</div></div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span> </div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    <span class="keyword">namespace</span>{</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>        [[nondiscard]]</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>        <span class="keywordtype">bool</span> ShouldLog(<a class="code hl_enumeration" href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">LogLevel</a> level);</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span> </div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>        [[nondiscard]]</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>        <span class="keywordtype">bool</span> IsHistoryEnabled();</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span> </div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>        <span class="keywordtype">void</span> OutputLog(std::string_view log_level_name, std::string_view category, std::string_view message);</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span> </div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>        <span class="keywordtype">void</span> AppendHistoryUnlocked(<a class="code hl_struct" href="structyamaneko__engine_1_1Log_1_1LogEntry.html">LogEntry</a>&amp;&amp; entry);</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    }</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    </div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceyamaneko__engine_1_1Log.html#a37e7c7f85bb6fb880de84731cb2b3ffe">SetMinimumLevel</a>(<a class="code hl_enumeration" href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">LogLevel</a> level);   </div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceyamaneko__engine_1_1Log.html#a773345fc15bbb6221545d00989932738">Initialize</a>(std::size_t capacity = 2000);</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceyamaneko__engine_1_1Log.html#ae40529107e3df0aed4ed121f0a005f17">Write</a>(<a class="code hl_enumeration" href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">LogLevel</a> level, std::string_view category, std::string_view message);</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    <span class="keyword">template</span>&lt;<span class="keyword">class</span>... Args&gt;</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceyamaneko__engine_1_1Log.html#a9398fb377073f755759ced6e1e0b91b9">Writef</a>(<a class="code hl_enumeration" href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">LogLevel</a> level, std::string_view category, std::format_string&lt;Args...&gt; format, Args&amp;&amp;... args);</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    [[nodiscard]]</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>    std::vector&lt;LogEntry&gt; <a class="code hl_function" href="namespaceyamaneko__engine_1_1Log.html#a0e7570644bf18986ee9917d49a3f1e7e">Snapshot</a>();</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceyamaneko__engine_1_1Log.html#a3c1ffc987c52ece7a883cc2cc64fc72c">Clear</a>();</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>}</div>
+<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html">yamaneko_engine::Log</a></div><div class="ttdoc">ログに関する関数の実装。</div><div class="ttdef"><b>Definition</b> Log.cpp:13</div></div>
+<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html_a0e7570644bf18986ee9917d49a3f1e7e"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html#a0e7570644bf18986ee9917d49a3f1e7e">yamaneko_engine::Log::Snapshot</a></div><div class="ttdeci">std::vector&lt; LogEntry &gt; Snapshot()</div><div class="ttdoc">ログ履歴をコピーして返します。</div><div class="ttdef"><b>Definition</b> Log.cpp:127</div></div>
+<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html_a37e7c7f85bb6fb880de84731cb2b3ffe"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html#a37e7c7f85bb6fb880de84731cb2b3ffe">yamaneko_engine::Log::SetMinimumLevel</a></div><div class="ttdeci">void SetMinimumLevel(LogLevel level)</div><div class="ttdoc">ログの最低レベルを設定します</div><div class="ttdef"><b>Definition</b> Log.cpp:54</div></div>
+<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html_a3c1ffc987c52ece7a883cc2cc64fc72c"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html#a3c1ffc987c52ece7a883cc2cc64fc72c">yamaneko_engine::Log::Clear</a></div><div class="ttdeci">void Clear()</div><div class="ttdoc">ログ履歴を削除します</div><div class="ttdef"><b>Definition</b> Log.cpp:137</div></div>
+<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html_a773345fc15bbb6221545d00989932738"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html#a773345fc15bbb6221545d00989932738">yamaneko_engine::Log::Initialize</a></div><div class="ttdeci">void Initialize(std::size_t capacity)</div><div class="ttdoc">ログシステムを初期化します</div><div class="ttdef"><b>Definition</b> Log.cpp:63</div></div>
+<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html_a777dbcdf81bca7126ba17c8f2f8fd096"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html#a777dbcdf81bca7126ba17c8f2f8fd096">yamaneko_engine::Log::GetLogLevelName</a></div><div class="ttdeci">const char * GetLogLevelName(LogLevel level) noexcept</div><div class="ttdoc">ログのレベル名を取得します</div><div class="ttdef"><b>Definition</b> Log.h:67</div></div>
+<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html_a9398fb377073f755759ced6e1e0b91b9"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html#a9398fb377073f755759ced6e1e0b91b9">yamaneko_engine::Log::Writef</a></div><div class="ttdeci">void Writef(LogLevel level, std::string_view category, std::format_string&lt; Args... &gt; format, Args &amp;&amp;... args)</div><div class="ttdoc">数値の中身をログとして出力します</div><div class="ttdef"><b>Definition</b> Log.cpp:109</div></div>
+<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html_abd235ea091bf6423a94baa3bac49f982"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html#abd235ea091bf6423a94baa3bac49f982">yamaneko_engine::Log::LogLevel</a></div><div class="ttdeci">LogLevel</div><div class="ttdoc">ログのレベル</div><div class="ttdef"><b>Definition</b> Log.h:53</div></div>
+<div class="ttc" id="anamespaceyamaneko__engine_1_1Log_html_ae40529107e3df0aed4ed121f0a005f17"><div class="ttname"><a href="namespaceyamaneko__engine_1_1Log.html#ae40529107e3df0aed4ed121f0a005f17">yamaneko_engine::Log::Write</a></div><div class="ttdeci">void Write(LogLevel level, std::string_view category, std::string_view message)</div><div class="ttdoc">ログを書きます</div><div class="ttdef"><b>Definition</b> Log.cpp:74</div></div>
+<div class="ttc" id="astructyamaneko__engine_1_1Log_1_1LogEntry_html"><div class="ttname"><a href="structyamaneko__engine_1_1Log_1_1LogEntry.html">yamaneko_engine::Log::LogEntry</a></div><div class="ttdoc">ログの出力に必要なデータの構造体</div><div class="ttdef"><b>Definition</b> Log.h:82</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

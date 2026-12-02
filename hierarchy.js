@@ -43,7 +43,6 @@ var hierarchy =
       [ "yamaneko_engine::GLTexture", "classyamaneko__engine_1_1GLTexture.html", null ]
     ] ],
     [ "yamaneko_engine::Scene", "classyamaneko__engine_1_1Scene.html", null ],
-    [ "yamaneko_engine::SubModule", "classyamaneko__engine_1_1SubModule.html", null ],
     [ "yamaneko_engine::Transform", "structyamaneko__engine_1_1Transform.html", null ],
     [ "yamaneko_engine::UIRenderer", "classyamaneko__engine_1_1UIRenderer.html", null ],
     [ "yamaneko_engine::Vertex", "structyamaneko__engine_1_1Vertex.html", null ],

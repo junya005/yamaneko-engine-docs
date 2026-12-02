@@ -56,10 +56,9 @@ var namespaceyamaneko__engine =
     [ "RHIShader", "classyamaneko__engine_1_1RHIShader.html", null ],
     [ "RHITexture", "classyamaneko__engine_1_1RHITexture.html", null ],
     [ "GameObject", "classyamaneko__engine_1_1GameObject.html", "classyamaneko__engine_1_1GameObject" ],
+    [ "Module", "classyamaneko__engine_1_1Module.html", "classyamaneko__engine_1_1Module" ],
     [ "Camera", "classyamaneko__engine_1_1Camera.html", null ],
     [ "MeshRenderModule", "classyamaneko__engine_1_1MeshRenderModule.html", null ],
-    [ "Module", "classyamaneko__engine_1_1Module.html", "classyamaneko__engine_1_1Module" ],
-    [ "SubModule", "classyamaneko__engine_1_1SubModule.html", null ],
     [ "Scene", "classyamaneko__engine_1_1Scene.html", "classyamaneko__engine_1_1Scene" ],
     [ "CreateApplication", "namespaceyamaneko__engine.html#af82d306c6f45252383b54d764d0f99c7", null ]
 ];
