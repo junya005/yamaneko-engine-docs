@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>My Project: engine/core/math/ViewInfo.h ソースファイル</title>
+<title>My Project: engine/director/include/yamaneko/director/scene/ViewInfo.h ソースファイル</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -95,10 +95,10 @@ $(function(){initNavTree('ViewInfo_8h_source.html','',''); });
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;Math.h&quot;</span></div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &quot;Transform.h&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;yamaneko/core/math/Math.h&quot;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &quot;yamaneko/core/math/Transform.h&quot;</span></div>
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceyamaneko__engine.html">yamaneko_engine</a> {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceyamaneko__engine_1_1director.html">yamaneko_engine::director</a> {</div>
 <div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    <span class="keyword">enum</span> MoveDirection {</div>
 <div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        FORWARD,</div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>        BACKWARD,</div>
@@ -109,12 +109,12 @@ $(function(){initNavTree('ViewInfo_8h_source.html','',''); });
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    };</div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
 <div class="foldopen" id="foldopen00027" data-start="{" data-end="};">
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="classyamaneko__engine_1_1ViewInfo.html">   27</a></span>    <span class="keyword">class </span>ViewInfo {</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="classyamaneko__engine_1_1director_1_1ViewInfo.html">   27</a></span>    <span class="keyword">class </span>ViewInfo {</div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keyword">public</span>:</div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        <span class="keyword">inline</span> <span class="keyword">static</span> ViewInfo* current = <span class="keyword">nullptr</span>;</div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>        <span class="keyword">inline</span> <span class="keyword">static</span> std::vector&lt;ViewInfo*&gt; view_info_instances = std::vector&lt;ViewInfo*&gt;();</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        <a class="code hl_struct" href="structyamaneko__engine_1_1Transform.html">Transform</a> transform;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        <a class="code hl_struct" href="structyamaneko__engine_1_1Transform.html">yamaneko_engine::Transform</a> transform;</div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        <span class="keywordtype">float</span> fov = 45.0f; <span class="comment">// 視野角</span></div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        <span class="keywordtype">bool</span> for_debug = <span class="keyword">false</span>; <span class="comment">// デバッグ用カメラかどうか</span></div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <span class="keywordtype">float</span> aspect_ratio = 16.0f / 9.0f; <span class="comment">// アスペクト比</span></div>
@@ -173,13 +173,13 @@ $(function(){initNavTree('ViewInfo_8h_source.html','',''); });
 <div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>            <span class="keywordtype">float</span> sensitivity = 0.1f; <span class="comment">// マウス感度</span></div>
 <div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>            xoffset *= sensitivity;</div>
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>            yoffset *= sensitivity;</div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>            transform.rotation.y += Math::Radians(xoffset);</div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>            transform.rotation.x += Math::Radians(yoffset);</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>            transform.rotation.y += yamaneko_engine::Math::Radians(xoffset);</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>            transform.rotation.x += yamaneko_engine::Math::Radians(yoffset);</div>
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>            <span class="comment">// 上下の回転を制限</span></div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>            <span class="keywordflow">if</span> (transform.rotation.x &gt; Math::Radians(89.0f))</div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>                transform.rotation.x = Math::Radians(89.0f);</div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>            <span class="keywordflow">if</span> (transform.rotation.x &lt; Math::Radians(-89.0f))</div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>                transform.rotation.x = Math::Radians(-89.0f);</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>            <span class="keywordflow">if</span> (transform.rotation.x &gt; yamaneko_engine::Math::Radians(89.0f))</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>                transform.rotation.x = yamaneko_engine::Math::Radians(89.0f);</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>            <span class="keywordflow">if</span> (transform.rotation.x &lt; yamaneko_engine::Math::Radians(-89.0f))</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>                transform.rotation.x = yamaneko_engine::Math::Radians(-89.0f);</div>
 <div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>        }</div>
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>        <span class="keywordtype">void</span> ProcessZoom(<span class="keywordtype">float</span> yoffset) {</div>
@@ -195,16 +195,16 @@ $(function(){initNavTree('ViewInfo_8h_source.html','',''); });
 <div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>        glm::highp_mat4 GetViewMatrix()<span class="keyword"> const </span>{</div>
 <div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>            Vector3 forward = transform.GetForwardVector();</div>
 <div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>            Vector3 up = transform.GetUpVector();</div>
-<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>            <span class="keywordflow">return</span> Math::LookAt(transform.position, transform.position + glm::normalize(forward), up);</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>            <span class="keywordflow">return</span> yamaneko_engine::Math::LookAt(transform.position, transform.position + glm::normalize(forward), up);</div>
 <div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>        }</div>
 <div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span> </div>
 <div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>        glm::highp_mat4 GetProjectionMatrix()<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>            <span class="keywordflow">return</span> Math::Perspective(Math::Radians(fov), aspect_ratio, near_plane, far_plane);</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>            <span class="keywordflow">return</span> yamaneko_engine::Math::Perspective(Math::Radians(fov), aspect_ratio, near_plane, far_plane);</div>
 <div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>        }</div>
 <div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>    };</div>
 </div>
 <div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>}</div>
-<div class="ttc" id="anamespaceyamaneko__engine_html"><div class="ttname"><a href="namespaceyamaneko__engine.html">yamaneko_engine</a></div><div class="ttdoc">glmのエイリアスと数学的関数の定義。</div><div class="ttdef"><b>Definition</b> BehaviorTree.h:19</div></div>
+<div class="ttc" id="anamespaceyamaneko__engine_1_1director_html"><div class="ttname"><a href="namespaceyamaneko__engine_1_1director.html">yamaneko_engine::director</a></div><div class="ttdoc">メディアの読み込みに関するクラスの宣言。</div><div class="ttdef"><b>Definition</b> Director.h:22</div></div>
 <div class="ttc" id="astructyamaneko__engine_1_1Transform_html"><div class="ttname"><a href="structyamaneko__engine_1_1Transform.html">yamaneko_engine::Transform</a></div><div class="ttdef"><b>Definition</b> Transform.h:17</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
@@ -212,7 +212,7 @@ $(function(){initNavTree('ViewInfo_8h_source.html','',''); });
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><b>engine</b></li><li class="navelem"><b>core</b></li><li class="navelem"><b>math</b></li><li class="navelem"><b>ViewInfo.h</b></li>
+    <li class="navelem"><b>engine</b></li><li class="navelem"><b>director</b></li><li class="navelem"><b>include</b></li><li class="navelem"><b>yamaneko</b></li><li class="navelem"><b>director</b></li><li class="navelem"><b>scene</b></li><li class="navelem"><b>ViewInfo.h</b></li>
     <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

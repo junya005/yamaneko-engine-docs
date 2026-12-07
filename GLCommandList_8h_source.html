@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>My Project: engine/rhi/backend/opengl/GLCommandList.h ソースファイル</title>
+<title>My Project: engine/director/include/yamaneko/director/rhi/backend/opengl/GLCommandList.h ソースファイル</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -95,15 +95,15 @@ $(function(){initNavTree('GLCommandList_8h_source.html','',''); });
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;../../RHICommandList.h&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;yamaneko/director/rhi/RHICommandList.h&quot;</span></div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &quot;GLBuffer.h&quot;</span></div>
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &quot;GLTexture.h&quot;</span></div>
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &quot;GLShader.h&quot;</span></div>
 <div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &lt;glad/glad.h&gt;</span></div>
 <div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceyamaneko__engine.html">yamaneko_engine</a> {</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceyamaneko__engine_1_1director.html">yamaneko_engine::director</a> {</div>
 <div class="foldopen" id="foldopen00021" data-start="{" data-end="};">
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="classyamaneko__engine_1_1GLCommandList.html">   21</a></span>    <span class="keyword">class </span><a class="code hl_class" href="classyamaneko__engine_1_1GLCommandList.html">GLCommandList</a> : <span class="keyword">public</span> <a class="code hl_class" href="classyamaneko__engine_1_1RHICommandList.html">RHICommandList</a> {</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="classyamaneko__engine_1_1director_1_1GLCommandList.html">   21</a></span>    <span class="keyword">class </span><a class="code hl_class" href="classyamaneko__engine_1_1director_1_1GLCommandList.html">GLCommandList</a> : <span class="keyword">public</span> <a class="code hl_class" href="classyamaneko__engine_1_1director_1_1RHICommandList.html">RHICommandList</a> {</div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keyword">public</span>:</div>
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>        <span class="keywordtype">void</span> Clear(<span class="keywordtype">float</span> r, <span class="keywordtype">float</span> g, <span class="keywordtype">float</span> b, <span class="keywordtype">float</span> a)<span class="keyword"> override </span>{</div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>            glClearColor(r, g, b, a);</div>
@@ -121,8 +121,8 @@ $(function(){initNavTree('GLCommandList_8h_source.html','',''); });
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>                glDisable(GL_DEPTH_TEST);</div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        }</div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        <span class="keywordtype">void</span> SetVertexBuffer(<a class="code hl_class" href="classyamaneko__engine_1_1RHIBuffer.html">RHIBuffer</a>* buffer)<span class="keyword"> override </span>{</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>            <a class="code hl_class" href="classyamaneko__engine_1_1GLBuffer.html">GLBuffer</a>* gl_buffer = <span class="keyword">static_cast&lt;</span><a class="code hl_class" href="classyamaneko__engine_1_1GLBuffer.html">GLBuffer</a>*<span class="keyword">&gt;</span>(buffer);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        <span class="keywordtype">void</span> SetVertexBuffer(<a class="code hl_class" href="classyamaneko__engine_1_1director_1_1RHIBuffer.html">RHIBuffer</a>* buffer)<span class="keyword"> override </span>{</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>            <a class="code hl_class" href="classyamaneko__engine_1_1director_1_1GLBuffer.html">GLBuffer</a>* gl_buffer = <span class="keyword">static_cast&lt;</span><a class="code hl_class" href="classyamaneko__engine_1_1director_1_1GLBuffer.html">GLBuffer</a>*<span class="keyword">&gt;</span>(buffer);</div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>            <span class="keywordflow">if</span> (!gl_buffer) <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>            <span class="keywordflow">if</span> (gl_buffer-&gt;GetVAO() != 0)</div>
@@ -131,23 +131,23 @@ $(function(){initNavTree('GLCommandList_8h_source.html','',''); });
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>            }</div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        }</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        <span class="keywordtype">void</span> SetIndexBuffer(<a class="code hl_class" href="classyamaneko__engine_1_1RHIBuffer.html">RHIBuffer</a>* buffer)<span class="keyword"> override </span>{</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>            <a class="code hl_class" href="classyamaneko__engine_1_1GLBuffer.html">GLBuffer</a>* gl_buffer = <span class="keyword">static_cast&lt;</span><a class="code hl_class" href="classyamaneko__engine_1_1GLBuffer.html">GLBuffer</a>*<span class="keyword">&gt;</span>(buffer);</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        <span class="keywordtype">void</span> SetIndexBuffer(<a class="code hl_class" href="classyamaneko__engine_1_1director_1_1RHIBuffer.html">RHIBuffer</a>* buffer)<span class="keyword"> override </span>{</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>            <a class="code hl_class" href="classyamaneko__engine_1_1director_1_1GLBuffer.html">GLBuffer</a>* gl_buffer = <span class="keyword">static_cast&lt;</span><a class="code hl_class" href="classyamaneko__engine_1_1director_1_1GLBuffer.html">GLBuffer</a>*<span class="keyword">&gt;</span>(buffer);</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>            <span class="keywordflow">if</span> (!gl_buffer) <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>            glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, gl_buffer-&gt;GetID());</div>
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        }</div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        <span class="keywordtype">void</span> SetTexture(<span class="keywordtype">int</span> slot, <a class="code hl_class" href="classyamaneko__engine_1_1RHITexture.html">RHITexture</a>* texture)<span class="keyword"> override </span>{</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>            <a class="code hl_class" href="classyamaneko__engine_1_1GLTexture.html">GLTexture</a>* gl_texture = <span class="keyword">static_cast&lt;</span><a class="code hl_class" href="classyamaneko__engine_1_1GLTexture.html">GLTexture</a>*<span class="keyword">&gt;</span>(texture);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        <span class="keywordtype">void</span> SetTexture(<span class="keywordtype">int</span> slot, <a class="code hl_class" href="classyamaneko__engine_1_1director_1_1RHITexture.html">RHITexture</a>* texture)<span class="keyword"> override </span>{</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>            <a class="code hl_class" href="classyamaneko__engine_1_1director_1_1GLTexture.html">GLTexture</a>* gl_texture = <span class="keyword">static_cast&lt;</span><a class="code hl_class" href="classyamaneko__engine_1_1director_1_1GLTexture.html">GLTexture</a>*<span class="keyword">&gt;</span>(texture);</div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>            <span class="keywordflow">if</span> (!gl_texture) <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
 <div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>            glActiveTexture(GL_TEXTURE0 + slot);</div>
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>            glBindTexture(GL_TEXTURE_2D, gl_texture-&gt;GetID());</div>
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        }</div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span> </div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        <span class="keywordtype">void</span> SetShader(<a class="code hl_class" href="classyamaneko__engine_1_1RHIShader.html">RHIShader</a>* shader)<span class="keyword"> override </span>{</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>            <a class="code hl_class" href="classyamaneko__engine_1_1GLShader.html">GLShader</a>* gl_shader = <span class="keyword">static_cast&lt;</span><a class="code hl_class" href="classyamaneko__engine_1_1GLShader.html">GLShader</a>*<span class="keyword">&gt;</span>(shader);</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        <span class="keywordtype">void</span> SetShader(<a class="code hl_class" href="classyamaneko__engine_1_1director_1_1RHIShader.html">RHIShader</a>* shader)<span class="keyword"> override </span>{</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>            <a class="code hl_class" href="classyamaneko__engine_1_1director_1_1GLShader.html">GLShader</a>* gl_shader = <span class="keyword">static_cast&lt;</span><a class="code hl_class" href="classyamaneko__engine_1_1director_1_1GLShader.html">GLShader</a>*<span class="keyword">&gt;</span>(shader);</div>
 <div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>            <span class="keywordflow">if</span> (!gl_shader) <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>            glUseProgram(gl_shader-&gt;GetID());</div>
@@ -163,22 +163,22 @@ $(function(){initNavTree('GLCommandList_8h_source.html','',''); });
 <div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    };</div>
 </div>
 <div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>}</div>
-<div class="ttc" id="aclassyamaneko__engine_1_1GLBuffer_html"><div class="ttname"><a href="classyamaneko__engine_1_1GLBuffer.html">yamaneko_engine::GLBuffer</a></div><div class="ttdef"><b>Definition</b> GLBuffer.h:18</div></div>
-<div class="ttc" id="aclassyamaneko__engine_1_1GLCommandList_html"><div class="ttname"><a href="classyamaneko__engine_1_1GLCommandList.html">yamaneko_engine::GLCommandList</a></div><div class="ttdef"><b>Definition</b> GLCommandList.h:21</div></div>
-<div class="ttc" id="aclassyamaneko__engine_1_1GLShader_html"><div class="ttname"><a href="classyamaneko__engine_1_1GLShader.html">yamaneko_engine::GLShader</a></div><div class="ttdef"><b>Definition</b> GLShader.h:22</div></div>
-<div class="ttc" id="aclassyamaneko__engine_1_1GLTexture_html"><div class="ttname"><a href="classyamaneko__engine_1_1GLTexture.html">yamaneko_engine::GLTexture</a></div><div class="ttdef"><b>Definition</b> GLTexture.h:18</div></div>
-<div class="ttc" id="aclassyamaneko__engine_1_1RHIBuffer_html"><div class="ttname"><a href="classyamaneko__engine_1_1RHIBuffer.html">yamaneko_engine::RHIBuffer</a></div><div class="ttdef"><b>Definition</b> RHIBuffer.h:15</div></div>
-<div class="ttc" id="aclassyamaneko__engine_1_1RHICommandList_html"><div class="ttname"><a href="classyamaneko__engine_1_1RHICommandList.html">yamaneko_engine::RHICommandList</a></div><div class="ttdef"><b>Definition</b> RHICommandList.h:19</div></div>
-<div class="ttc" id="aclassyamaneko__engine_1_1RHIShader_html"><div class="ttname"><a href="classyamaneko__engine_1_1RHIShader.html">yamaneko_engine::RHIShader</a></div><div class="ttdef"><b>Definition</b> RHIShader.h:18</div></div>
-<div class="ttc" id="aclassyamaneko__engine_1_1RHITexture_html"><div class="ttname"><a href="classyamaneko__engine_1_1RHITexture.html">yamaneko_engine::RHITexture</a></div><div class="ttdef"><b>Definition</b> RHITexture.h:33</div></div>
-<div class="ttc" id="anamespaceyamaneko__engine_html"><div class="ttname"><a href="namespaceyamaneko__engine.html">yamaneko_engine</a></div><div class="ttdoc">glmのエイリアスと数学的関数の定義。</div><div class="ttdef"><b>Definition</b> BehaviorTree.h:19</div></div>
+<div class="ttc" id="aclassyamaneko__engine_1_1director_1_1GLBuffer_html"><div class="ttname"><a href="classyamaneko__engine_1_1director_1_1GLBuffer.html">yamaneko_engine::director::GLBuffer</a></div><div class="ttdef"><b>Definition</b> GLBuffer.h:18</div></div>
+<div class="ttc" id="aclassyamaneko__engine_1_1director_1_1GLCommandList_html"><div class="ttname"><a href="classyamaneko__engine_1_1director_1_1GLCommandList.html">yamaneko_engine::director::GLCommandList</a></div><div class="ttdef"><b>Definition</b> GLCommandList.h:21</div></div>
+<div class="ttc" id="aclassyamaneko__engine_1_1director_1_1GLShader_html"><div class="ttname"><a href="classyamaneko__engine_1_1director_1_1GLShader.html">yamaneko_engine::director::GLShader</a></div><div class="ttdef"><b>Definition</b> GLShader.h:22</div></div>
+<div class="ttc" id="aclassyamaneko__engine_1_1director_1_1GLTexture_html"><div class="ttname"><a href="classyamaneko__engine_1_1director_1_1GLTexture.html">yamaneko_engine::director::GLTexture</a></div><div class="ttdef"><b>Definition</b> GLTexture.h:18</div></div>
+<div class="ttc" id="aclassyamaneko__engine_1_1director_1_1RHIBuffer_html"><div class="ttname"><a href="classyamaneko__engine_1_1director_1_1RHIBuffer.html">yamaneko_engine::director::RHIBuffer</a></div><div class="ttdef"><b>Definition</b> RHIBuffer.h:15</div></div>
+<div class="ttc" id="aclassyamaneko__engine_1_1director_1_1RHICommandList_html"><div class="ttname"><a href="classyamaneko__engine_1_1director_1_1RHICommandList.html">yamaneko_engine::director::RHICommandList</a></div><div class="ttdef"><b>Definition</b> RHICommandList.h:19</div></div>
+<div class="ttc" id="aclassyamaneko__engine_1_1director_1_1RHIShader_html"><div class="ttname"><a href="classyamaneko__engine_1_1director_1_1RHIShader.html">yamaneko_engine::director::RHIShader</a></div><div class="ttdef"><b>Definition</b> RHIShader.h:18</div></div>
+<div class="ttc" id="aclassyamaneko__engine_1_1director_1_1RHITexture_html"><div class="ttname"><a href="classyamaneko__engine_1_1director_1_1RHITexture.html">yamaneko_engine::director::RHITexture</a></div><div class="ttdef"><b>Definition</b> RHITexture.h:33</div></div>
+<div class="ttc" id="anamespaceyamaneko__engine_1_1director_html"><div class="ttname"><a href="namespaceyamaneko__engine_1_1director.html">yamaneko_engine::director</a></div><div class="ttdoc">メディアの読み込みに関するクラスの宣言。</div><div class="ttdef"><b>Definition</b> Director.h:22</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><b>engine</b></li><li class="navelem"><b>rhi</b></li><li class="navelem"><b>backend</b></li><li class="navelem"><b>opengl</b></li><li class="navelem"><b>GLCommandList.h</b></li>
+    <li class="navelem"><b>engine</b></li><li class="navelem"><b>director</b></li><li class="navelem"><b>include</b></li><li class="navelem"><b>yamaneko</b></li><li class="navelem"><b>director</b></li><li class="navelem"><b>rhi</b></li><li class="navelem"><b>backend</b></li><li class="navelem"><b>opengl</b></li><li class="navelem"><b>GLCommandList.h</b></li>
     <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

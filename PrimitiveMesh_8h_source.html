@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>My Project: engine/renderer/3d/PrimitiveMesh.h ソースファイル</title>
+<title>My Project: engine/director/include/yamaneko/director/renderer/3d/PrimitiveMesh.h ソースファイル</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -96,12 +96,13 @@ $(function(){initNavTree('PrimitiveMesh_8h_source.html','',''); });
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
 <div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &quot;renderer/3d/Vertex.h&quot;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &quot;yamaneko/director/renderer/3d/Vertex.h&quot;</span></div>
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span></div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceyamaneko__engine_1_1PrimitiveMesh.html">yamaneko_engine::PrimitiveMesh</a> {</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceyamaneko__engine_1_1PrimitiveMesh.html#ac3edb5667d1f2a3de0f1d1c64995d40f">GenerateCube</a>(std::vector&lt;Vertex&gt;&amp; vertices, std::vector&lt;unsigned int&gt;&amp; indices);</div>
+<div class="foldopen" id="foldopen00020" data-start="{" data-end="}">
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="namespaceyamaneko__engine_1_1director_1_1PrimitiveMesh.html">   20</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceyamaneko__engine_1_1director_1_1PrimitiveMesh.html">yamaneko_engine::director::PrimitiveMesh</a> {</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceyamaneko__engine_1_1director_1_1PrimitiveMesh.html#a6faba5c584f85b07fc432877e253c554">GenerateCube</a>(std::vector&lt;Vertex&gt;&amp; vertices, std::vector&lt;unsigned int&gt;&amp; indices);</div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span></div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceyamaneko__engine_1_1PrimitiveMesh.html#a01a34636572cd86a07792f914b031850">GenerateUVSphere</a>(</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceyamaneko__engine_1_1director_1_1PrimitiveMesh.html#a7152a10de76e63ad256c399f4d8f32f8">GenerateUVSphere</a>(</div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        std::vector&lt;Vertex&gt;&amp; vertices, </div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        std::vector&lt;unsigned int&gt;&amp; indices, </div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        <span class="keywordtype">float</span> radius = 0.5f, <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> </div>
@@ -109,19 +110,20 @@ $(function(){initNavTree('PrimitiveMesh_8h_source.html','',''); });
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>        <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> stackCount = 18</div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    );</div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span></div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceyamaneko__engine_1_1PrimitiveMesh.html#aba5bad14dcab271ee37dd886dfc6d80e">GeneratePlane</a>(std::vector&lt;Vertex&gt;&amp; vertices, std::vector&lt;unsigned int&gt;&amp; indices);</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceyamaneko__engine_1_1director_1_1PrimitiveMesh.html#af3e0f6b9d10f094101b931c4105bad54">GeneratePlane</a>(std::vector&lt;Vertex&gt;&amp; vertices, std::vector&lt;unsigned int&gt;&amp; indices);</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>}</div>
-<div class="ttc" id="anamespaceyamaneko__engine_1_1PrimitiveMesh_html"><div class="ttname"><a href="namespaceyamaneko__engine_1_1PrimitiveMesh.html">yamaneko_engine::PrimitiveMesh</a></div><div class="ttdoc">エンジンのビルトインメッシュを生成する関数の定義。</div><div class="ttdef"><b>Definition</b> PrimitiveMesh.cpp:15</div></div>
-<div class="ttc" id="anamespaceyamaneko__engine_1_1PrimitiveMesh_html_a01a34636572cd86a07792f914b031850"><div class="ttname"><a href="namespaceyamaneko__engine_1_1PrimitiveMesh.html#a01a34636572cd86a07792f914b031850">yamaneko_engine::PrimitiveMesh::GenerateUVSphere</a></div><div class="ttdeci">void GenerateUVSphere(std::vector&lt; Vertex &gt; &amp;vertices, std::vector&lt; unsigned int &gt; &amp;indices, float radius, unsigned int sectorCount, unsigned int stackCount)</div><div class="ttdoc">UV球の頂点データとインデックスデータを生成します。</div><div class="ttdef"><b>Definition</b> PrimitiveMesh.cpp:59</div></div>
-<div class="ttc" id="anamespaceyamaneko__engine_1_1PrimitiveMesh_html_aba5bad14dcab271ee37dd886dfc6d80e"><div class="ttname"><a href="namespaceyamaneko__engine_1_1PrimitiveMesh.html#aba5bad14dcab271ee37dd886dfc6d80e">yamaneko_engine::PrimitiveMesh::GeneratePlane</a></div><div class="ttdeci">void GeneratePlane(std::vector&lt; Vertex &gt; &amp;vertices, std::vector&lt; unsigned int &gt; &amp;indices)</div><div class="ttdoc">平面メッシュの頂点データとインデックスデータを生成します。</div><div class="ttdef"><b>Definition</b> PrimitiveMesh.cpp:101</div></div>
-<div class="ttc" id="anamespaceyamaneko__engine_1_1PrimitiveMesh_html_ac3edb5667d1f2a3de0f1d1c64995d40f"><div class="ttname"><a href="namespaceyamaneko__engine_1_1PrimitiveMesh.html#ac3edb5667d1f2a3de0f1d1c64995d40f">yamaneko_engine::PrimitiveMesh::GenerateCube</a></div><div class="ttdeci">void GenerateCube(std::vector&lt; Vertex &gt; &amp;vertices, std::vector&lt; unsigned int &gt; &amp;indices)</div><div class="ttdoc">キューブのメッシュデータを生成し、頂点配列とインデックス配列に書き込みます。</div><div class="ttdef"><b>Definition</b> PrimitiveMesh.cpp:16</div></div>
+</div>
+<div class="ttc" id="anamespaceyamaneko__engine_1_1director_1_1PrimitiveMesh_html"><div class="ttname"><a href="namespaceyamaneko__engine_1_1director_1_1PrimitiveMesh.html">yamaneko_engine::director::PrimitiveMesh</a></div><div class="ttdoc">エンジンのビルトインメッシュを生成する関数の宣言。</div><div class="ttdef"><b>Definition</b> PrimitiveMesh.h:20</div></div>
+<div class="ttc" id="anamespaceyamaneko__engine_1_1director_1_1PrimitiveMesh_html_a6faba5c584f85b07fc432877e253c554"><div class="ttname"><a href="namespaceyamaneko__engine_1_1director_1_1PrimitiveMesh.html#a6faba5c584f85b07fc432877e253c554">yamaneko_engine::director::PrimitiveMesh::GenerateCube</a></div><div class="ttdeci">void GenerateCube(std::vector&lt; Vertex &gt; &amp;vertices, std::vector&lt; unsigned int &gt; &amp;indices)</div><div class="ttdoc">キューブのメッシュデータを生成し、頂点配列とインデックス配列に書き込みます。</div><div class="ttdef"><b>Definition</b> PrimitiveMesh.cpp:16</div></div>
+<div class="ttc" id="anamespaceyamaneko__engine_1_1director_1_1PrimitiveMesh_html_a7152a10de76e63ad256c399f4d8f32f8"><div class="ttname"><a href="namespaceyamaneko__engine_1_1director_1_1PrimitiveMesh.html#a7152a10de76e63ad256c399f4d8f32f8">yamaneko_engine::director::PrimitiveMesh::GenerateUVSphere</a></div><div class="ttdeci">void GenerateUVSphere(std::vector&lt; Vertex &gt; &amp;vertices, std::vector&lt; unsigned int &gt; &amp;indices, float radius=0.5f, unsigned int sectorCount=36, unsigned int stackCount=18)</div><div class="ttdoc">UV球の頂点データとインデックスデータを生成します。</div><div class="ttdef"><b>Definition</b> PrimitiveMesh.cpp:59</div></div>
+<div class="ttc" id="anamespaceyamaneko__engine_1_1director_1_1PrimitiveMesh_html_af3e0f6b9d10f094101b931c4105bad54"><div class="ttname"><a href="namespaceyamaneko__engine_1_1director_1_1PrimitiveMesh.html#af3e0f6b9d10f094101b931c4105bad54">yamaneko_engine::director::PrimitiveMesh::GeneratePlane</a></div><div class="ttdeci">void GeneratePlane(std::vector&lt; Vertex &gt; &amp;vertices, std::vector&lt; unsigned int &gt; &amp;indices)</div><div class="ttdoc">平面メッシュの頂点データとインデックスデータを生成します。</div><div class="ttdef"><b>Definition</b> PrimitiveMesh.cpp:101</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><b>engine</b></li><li class="navelem"><b>renderer</b></li><li class="navelem"><b>3d</b></li><li class="navelem"><b>PrimitiveMesh.h</b></li>
+    <li class="navelem"><b>engine</b></li><li class="navelem"><b>director</b></li><li class="navelem"><b>include</b></li><li class="navelem"><b>yamaneko</b></li><li class="navelem"><b>director</b></li><li class="navelem"><b>renderer</b></li><li class="navelem"><b>3d</b></li><li class="navelem"><b>PrimitiveMesh.h</b></li>
     <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

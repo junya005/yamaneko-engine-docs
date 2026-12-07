@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>My Project: engine/core/io/FileSystem.h ソースファイル</title>
+<title>My Project: engine/core/include/yamaneko/core/io/FileSystem.h ソースファイル</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -100,7 +100,8 @@ $(function(){initNavTree('FileSystem_8h_source.html','',''); });
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &lt;fstream&gt;</span></div>
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &lt;sstream&gt;</span></div>
 <div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceyamaneko__engine_1_1FileSystem.html">yamaneko_engine::FileSystem</a> {</div>
+<div class="foldopen" id="foldopen00019" data-start="{" data-end="}">
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="namespaceyamaneko__engine_1_1FileSystem.html">   19</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceyamaneko__engine_1_1FileSystem.html">yamaneko_engine::FileSystem</a> {</div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="comment">/* text read/write */</span></div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    </div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    std::string <a class="code hl_function" href="namespaceyamaneko__engine_1_1FileSystem.html#a23933ae16d6a82c67096ed59d626f308">ReadAllText</a>(<span class="keyword">const</span> std::string&amp; path);</div>
@@ -119,7 +120,8 @@ $(function(){initNavTree('FileSystem_8h_source.html','',''); });
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span></div>
 <div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="namespaceyamaneko__engine_1_1FileSystem.html#a5bc7abe7e45e48910dd185e266883b9e">IsExists</a>(<span class="keyword">const</span> std::string&amp; path);</div>
 <div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>}</div>
-<div class="ttc" id="anamespaceyamaneko__engine_1_1FileSystem_html"><div class="ttname"><a href="namespaceyamaneko__engine_1_1FileSystem.html">yamaneko_engine::FileSystem</a></div><div class="ttdoc">ファイルの読み書き及びユーティリティに関するクラスの実装。</div><div class="ttdef"><b>Definition</b> FileSystem.cpp:21</div></div>
+</div>
+<div class="ttc" id="anamespaceyamaneko__engine_1_1FileSystem_html"><div class="ttname"><a href="namespaceyamaneko__engine_1_1FileSystem.html">yamaneko_engine::FileSystem</a></div><div class="ttdoc">ファイルの読み書き及びユーティリティに関するクラスの宣言。</div><div class="ttdef"><b>Definition</b> FileSystem.h:19</div></div>
 <div class="ttc" id="anamespaceyamaneko__engine_1_1FileSystem_html_a23933ae16d6a82c67096ed59d626f308"><div class="ttname"><a href="namespaceyamaneko__engine_1_1FileSystem.html#a23933ae16d6a82c67096ed59d626f308">yamaneko_engine::FileSystem::ReadAllText</a></div><div class="ttdeci">std::string ReadAllText(const std::string &amp;path)</div><div class="ttdoc">指定されたパスのファイルを文字列として取得する</div><div class="ttdef"><b>Definition</b> FileSystem.cpp:22</div></div>
 <div class="ttc" id="anamespaceyamaneko__engine_1_1FileSystem_html_a25d53871667f793d9b17627fca990750"><div class="ttname"><a href="namespaceyamaneko__engine_1_1FileSystem.html#a25d53871667f793d9b17627fca990750">yamaneko_engine::FileSystem::AppendText</a></div><div class="ttdeci">bool AppendText(const std::string &amp;path, const std::string &amp;text)</div><div class="ttdoc">指定されたパスのファイルの末尾に文字列を書き込む</div><div class="ttdef"><b>Definition</b> FileSystem.cpp:41</div></div>
 <div class="ttc" id="anamespaceyamaneko__engine_1_1FileSystem_html_a27b35fd91bc60c991bf41918f0d8cc8a"><div class="ttname"><a href="namespaceyamaneko__engine_1_1FileSystem.html#a27b35fd91bc60c991bf41918f0d8cc8a">yamaneko_engine::FileSystem::ReadAllBytes</a></div><div class="ttdeci">std::vector&lt; char &gt; ReadAllBytes(const std::string &amp;path)</div><div class="ttdoc">指定されたパスのファイルをバイトとして取得する</div><div class="ttdef"><b>Definition</b> FileSystem.cpp:50</div></div>
@@ -132,7 +134,7 @@ $(function(){initNavTree('FileSystem_8h_source.html','',''); });
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><b>engine</b></li><li class="navelem"><b>core</b></li><li class="navelem"><b>io</b></li><li class="navelem"><b>FileSystem.h</b></li>
+    <li class="navelem"><b>engine</b></li><li class="navelem"><b>core</b></li><li class="navelem"><b>include</b></li><li class="navelem"><b>yamaneko</b></li><li class="navelem"><b>core</b></li><li class="navelem"><b>io</b></li><li class="navelem"><b>FileSystem.h</b></li>
     <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

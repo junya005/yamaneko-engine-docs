@@ -30,6 +30,7 @@ var NAVTREE =
       [ "名前空間メンバ", "namespacemembers.html", [
         [ "全て", "namespacemembers.html", null ],
         [ "関数", "namespacemembers_func.html", null ],
+        [ "型定義", "namespacemembers_type.html", null ],
         [ "列挙型", "namespacemembers_enum.html", null ]
       ] ]
     ] ],
@@ -50,7 +51,8 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"Application_8h_source.html"
+"BTBlackBoard_8h_source.html",
+"input_2Input_8h.html"
 ];
 
 var SYNCONMSG = 'クリックで同期表示が無効になります';

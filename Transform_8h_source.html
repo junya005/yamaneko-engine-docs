@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>My Project: engine/core/math/Transform.h ソースファイル</title>
+<title>My Project: engine/core/include/yamaneko/core/math/Transform.h ソースファイル</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -95,7 +95,7 @@ $(function(){initNavTree('Transform_8h_source.html','',''); });
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;Math.h&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;yamaneko/core/math/Math.h&quot;</span></div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceyamaneko__engine.html">yamaneko_engine</a> {</div>
 <div class="foldopen" id="foldopen00017" data-start="{" data-end="};">
@@ -108,8 +108,8 @@ $(function(){initNavTree('Transform_8h_source.html','',''); });
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>        Matrix4 GetRotationMatrix()<span class="keyword"> const </span>{</div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>            Matrix4 rot = Matrix4(1.0f);</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>            rot = Math::Rotate(rot, rotation.y, Vector3(0.0f, 1.0f, 0.0f));</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>            rot = Math::Rotate(rot, rotation.x, Vector3(1.0f, 0.0f, 0.0f));</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>            rot = Math::Rotate(rot, rotation.x, Vector3(1.0f, 0.0f, 0.0f));</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>            rot = Math::Rotate(rot, rotation.y, Vector3(0.0f, 1.0f, 0.0f));</div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>            rot = Math::Rotate(rot, rotation.z, Vector3(0.0f, 0.0f, 1.0f));</div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>            <span class="keywordflow">return</span> rot;</div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>        }</div>
@@ -136,14 +136,14 @@ $(function(){initNavTree('Transform_8h_source.html','',''); });
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    };</div>
 </div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>}</div>
-<div class="ttc" id="anamespaceyamaneko__engine_html"><div class="ttname"><a href="namespaceyamaneko__engine.html">yamaneko_engine</a></div><div class="ttdoc">glmのエイリアスと数学的関数の定義。</div><div class="ttdef"><b>Definition</b> BehaviorTree.h:19</div></div>
+<div class="ttc" id="anamespaceyamaneko__engine_html"><div class="ttname"><a href="namespaceyamaneko__engine.html">yamaneko_engine</a></div><div class="ttdoc">glmのエイリアスと数学的関数のラッパー。</div><div class="ttdef"><b>Definition</b> BehaviorTree.h:19</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><b>engine</b></li><li class="navelem"><b>core</b></li><li class="navelem"><b>math</b></li><li class="navelem"><b>Transform.h</b></li>
+    <li class="navelem"><b>engine</b></li><li class="navelem"><b>core</b></li><li class="navelem"><b>include</b></li><li class="navelem"><b>yamaneko</b></li><li class="navelem"><b>core</b></li><li class="navelem"><b>math</b></li><li class="navelem"><b>Transform.h</b></li>
     <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

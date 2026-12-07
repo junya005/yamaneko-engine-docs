@@ -1,0 +1,166 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>My Project: yamaneko_engine::Time クラス</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">My Project
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','検索',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classyamaneko__engine_1_1Time.html','','classyamaneko__engine_1_1Time-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">yamaneko_engine::Time クラス</div></div>
+</div><!--header-->
+<div class="contents">
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+公開型</h2></td></tr>
+<tr class="memitem:adb7bbddd0d85d749ed5f399b8679126f" id="r_adb7bbddd0d85d749ed5f399b8679126f"><td class="memItemLeft" align="right" valign="top"><a id="adb7bbddd0d85d749ed5f399b8679126f" name="adb7bbddd0d85d749ed5f399b8679126f"></a>
+using&#160;</td><td class="memItemRight" valign="bottom"><b>Clock</b> = std::chrono::steady_clock</td></tr>
+<tr class="memitem:a1ee115c0a65ce226d7c6d09538bbafd2" id="r_a1ee115c0a65ce226d7c6d09538bbafd2"><td class="memItemLeft" align="right" valign="top"><a id="a1ee115c0a65ce226d7c6d09538bbafd2" name="a1ee115c0a65ce226d7c6d09538bbafd2"></a>
+using&#160;</td><td class="memItemRight" valign="bottom"><b>TimePoint</b> = std::chrono::time_point&lt;Clock&gt;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:a218200be5e40eed03aca18e83e35dd8b" id="r_a218200be5e40eed03aca18e83e35dd8b"><td class="memItemLeft" align="right" valign="top"><a id="a218200be5e40eed03aca18e83e35dd8b" name="a218200be5e40eed03aca18e83e35dd8b"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>Time</b> (double fixed_delta_time=1.0/60.0, double max_delta_time=0.25)</td></tr>
+<tr class="memitem:a6218ee2344348a1c31e833552bd7ec34" id="r_a6218ee2344348a1c31e833552bd7ec34"><td class="memItemLeft" align="right" valign="top"><a id="a6218ee2344348a1c31e833552bd7ec34" name="a6218ee2344348a1c31e833552bd7ec34"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>Time</b> (const Time &amp;)=delete</td></tr>
+<tr class="memitem:a5896ebe763248e65a1d009b2683c97ad" id="r_a5896ebe763248e65a1d009b2683c97ad"><td class="memItemLeft" align="right" valign="top"><a id="a5896ebe763248e65a1d009b2683c97ad" name="a5896ebe763248e65a1d009b2683c97ad"></a>
+Time &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (const Time &amp;)=delete</td></tr>
+<tr class="memitem:a8eb3f67fe680b8c7c8703a686c585eaf" id="r_a8eb3f67fe680b8c7c8703a686c585eaf"><td class="memItemLeft" align="right" valign="top"><a id="a8eb3f67fe680b8c7c8703a686c585eaf" name="a8eb3f67fe680b8c7c8703a686c585eaf"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Update</b> ()</td></tr>
+<tr class="memitem:af72a5bba72f88e5dfde0982a077fd572" id="r_af72a5bba72f88e5dfde0982a077fd572"><td class="memItemLeft" align="right" valign="top"><a id="af72a5bba72f88e5dfde0982a077fd572" name="af72a5bba72f88e5dfde0982a077fd572"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>ShouldStepFixedUpdate</b> ()</td></tr>
+<tr class="memitem:ac18d257fd52f21bce86aff318915ca1a" id="r_ac18d257fd52f21bce86aff318915ca1a"><td class="memItemLeft" align="right" valign="top"><a id="ac18d257fd52f21bce86aff318915ca1a" name="ac18d257fd52f21bce86aff318915ca1a"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>Reset</b> ()</td></tr>
+<tr class="memitem:a977daad4fe5fbef9e16165bcb5c8c5e2" id="r_a977daad4fe5fbef9e16165bcb5c8c5e2"><td class="memItemLeft" align="right" valign="top"><a id="a977daad4fe5fbef9e16165bcb5c8c5e2" name="a977daad4fe5fbef9e16165bcb5c8c5e2"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>GetDeltaTime</b> () const</td></tr>
+<tr class="memitem:af199becdf9a3c3f035852c2d7f627167" id="r_af199becdf9a3c3f035852c2d7f627167"><td class="memItemLeft" align="right" valign="top"><a id="af199becdf9a3c3f035852c2d7f627167" name="af199becdf9a3c3f035852c2d7f627167"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>GetUnscaledDeltaTime</b> () const</td></tr>
+<tr class="memitem:af8785d465dfcec4d47952c931b7081c8" id="r_af8785d465dfcec4d47952c931b7081c8"><td class="memItemLeft" align="right" valign="top"><a id="af8785d465dfcec4d47952c931b7081c8" name="af8785d465dfcec4d47952c931b7081c8"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>GetFixedDeltaTime</b> () const</td></tr>
+<tr class="memitem:a9a8b9a60c9bf02be22614fb57b7b05f3" id="r_a9a8b9a60c9bf02be22614fb57b7b05f3"><td class="memItemLeft" align="right" valign="top"><a id="a9a8b9a60c9bf02be22614fb57b7b05f3" name="a9a8b9a60c9bf02be22614fb57b7b05f3"></a>
+double&#160;</td><td class="memItemRight" valign="bottom"><b>GetTotalTime</b> () const</td></tr>
+<tr class="memitem:a5db33c55dc9290b82bfb9c12a6879fe4" id="r_a5db33c55dc9290b82bfb9c12a6879fe4"><td class="memItemLeft" align="right" valign="top"><a id="a5db33c55dc9290b82bfb9c12a6879fe4" name="a5db33c55dc9290b82bfb9c12a6879fe4"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetTimeScale</b> (double scale)</td></tr>
+<tr class="memitem:ac019b64bf84e59b410030907bfd116a8" id="r_ac019b64bf84e59b410030907bfd116a8"><td class="memItemLeft" align="right" valign="top"><a id="ac019b64bf84e59b410030907bfd116a8" name="ac019b64bf84e59b410030907bfd116a8"></a>
+double&#160;</td><td class="memItemRight" valign="bottom"><b>GetTimeScale</b> () const</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静的公開変数類</h2></td></tr>
+<tr class="memitem:ade538e0e80b87c5c8ce660bfb82c51f8" id="r_ade538e0e80b87c5c8ce660bfb82c51f8"><td class="memItemLeft" align="right" valign="top"><a id="ade538e0e80b87c5c8ce660bfb82c51f8" name="ade538e0e80b87c5c8ce660bfb82c51f8"></a>
+uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>last_ticks</b> = 0</td></tr>
+<tr class="memitem:adfc69999dc03bb9cb059aee5833121e5" id="r_adfc69999dc03bb9cb059aee5833121e5"><td class="memItemLeft" align="right" valign="top"><a id="adfc69999dc03bb9cb059aee5833121e5" name="adfc69999dc03bb9cb059aee5833121e5"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>delta_time</b> = 0.0f</td></tr>
+<tr class="memitem:a6f69691cf70cba4ce072f4d1723a23d5" id="r_a6f69691cf70cba4ce072f4d1723a23d5"><td class="memItemLeft" align="right" valign="top"><a id="a6f69691cf70cba4ce072f4d1723a23d5" name="a6f69691cf70cba4ce072f4d1723a23d5"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>total_time</b> = 0.0f</td></tr>
+<tr class="memitem:a239c6a807e776f4c0f34661be6f9a0ac" id="r_a239c6a807e776f4c0f34661be6f9a0ac"><td class="memItemLeft" align="right" valign="top"><a id="a239c6a807e776f4c0f34661be6f9a0ac" name="a239c6a807e776f4c0f34661be6f9a0ac"></a>
+uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>frame_count</b> = 0</td></tr>
+<tr class="memitem:af1af27fb3b0508b6b56a7907814b0509" id="r_af1af27fb3b0508b6b56a7907814b0509"><td class="memItemLeft" align="right" valign="top"><a id="af1af27fb3b0508b6b56a7907814b0509" name="af1af27fb3b0508b6b56a7907814b0509"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>max_delta_time</b> = 0.1f</td></tr>
+</table>
+<hr/>このクラス詳解は次のファイルから抽出されました:<ul>
+<li>engine/core/include/yamaneko/core/time/<a class="el" href="core_2include_2yamaneko_2core_2time_2Time_8h_source.html">Time.h</a></li>
+<li>engine/platform/sdl/<b>Time.cpp</b></li>
+<li>engine/core/src/time/<a class="el" href="core_2src_2time_2Time_8cpp.html">Time.cpp</a></li>
+<li>engine/platform/sdl/<a class="el" href="platform_2sdl_2Time_8h_source.html">Time.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespaceyamaneko__engine.html">yamaneko_engine</a></li><li class="navelem"><a href="classyamaneko__engine_1_1Time.html">Time</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

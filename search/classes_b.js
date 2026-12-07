@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['vertex_0',['Vertex',['../structyamaneko__engine_1_1Vertex.html',1,'yamaneko_engine']]],
-  ['viewinfo_1',['ViewInfo',['../classyamaneko__engine_1_1ViewInfo.html',1,'yamaneko_engine']]]
+  ['scene_0',['Scene',['../classyamaneko__engine_1_1director_1_1Scene.html',1,'yamaneko_engine::director']]],
+  ['sdlrendersurface_1',['SDLRenderSurface',['../classyamaneko__engine_1_1director_1_1SDLRenderSurface.html',1,'yamaneko_engine::director']]]
 ];
